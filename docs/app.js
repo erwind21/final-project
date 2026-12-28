@@ -111,9 +111,13 @@ function tampil(keluar, letak) {
   const urut = p.map((v, i) => [v, i]).sort((a, b) => b[0] - a[0]).slice(0, 3);
   const [nilai, juara] = urut[0], nama = kelas[juara], d = info[nama];
   const yakin = nilai >= metrik.batas_yakin.batas, bukan = nama === "bukan rempah";
+  // Pembanding ditampilkan kalau tebakan kedua minimal 10%, atau memang rempah yang mirip
+  const [nilai2, kedua] = urut[1], dekat = nilai2 >= 0.1, kembar = !!d && (d.mirip || "").split(", ").includes(kelas[kedua]);
+  const d2 = !bukan && (dekat || kembar) ? info[kelas[kedua]] : null;
   const vonis = bukan
     ? ["ragu", "Benda ini sepertinya bukan salah satu dari 30 rempah yang dikenali."]
-    : yakin ? ["yakin", `Yakin, ${persen(nilai)}`] : ["ragu", `Belum yakin, ${persen(nilai)}. Coba foto lebih dekat atau lebih terang.`];
+    : yakin && d2 && dekat ? ["ragu", `Kemungkinan ${nama} (${persen(nilai)}), tetapi bisa juga ${kelas[kedua]} (${persen(nilai2)}). Bandingkan cirinya di bawah.`]
+    : yakin ? ["yakin", `Yakin, ${persen(nilai)}${d2 ? `. Bentuknya mirip ${kelas[kedua]}, jadi bandingkan cirinya di bawah.` : ""}`] : ["ragu", `Belum yakin, ${persen(nilai)}. Coba foto lebih dekat atau lebih terang.`];
   const baris = urut.map(([v, i]) => `<div><span>${kelas[i]}</span><span class="isi"><b style="width:${v * 100}%"></b></span><span>${persen(v)}</span></div>`).join("");
   const tabel = model.map((m) => {
     const i = keluar[m].p.indexOf(Math.max(...keluar[m].p));
@@ -123,8 +127,9 @@ function tampil(keluar, letak) {
     <div class="nama"><h2>${bukan ? "Bukan rempah" : nama}</h2>${d ? `<i>${d.latin}</i>` : ""}<p class="vonis ${vonis[0]}">${vonis[1]}</p></div>
     <div class="batang">${baris}</div>
     ${d ? `<div class="dua"><figure><canvas id="punya" width="320" height="320"></canvas><figcaption>Foto Anda</figcaption></figure>
-      <figure><img src="acuan/${d.foto}" alt="Foto acuan ${nama}"><figcaption>Contoh ${nama}</figcaption></figure></div>
-      <div class="info"><p><b>Ciri:</b> ${d.ciri}</p><p><b>Dipakai untuk:</b> ${d.dipakai}</p>${d.mirip ? `<p><b>Sering tertukar:</b> ${d.mirip}</p>` : ""}</div>` : ""}
+      <figure><img src="acuan/${d.foto}" alt="Foto acuan ${nama}"><figcaption>Contoh ${nama}</figcaption></figure>
+      ${d2 ? `<figure><img src="acuan/${d2.foto}" alt="Foto acuan ${kelas[kedua]}"><figcaption>Contoh ${kelas[kedua]}</figcaption></figure>` : ""}</div>
+      <div class="info"><p><b>Ciri${d2 ? ` ${nama}` : ""}:</b> ${d.ciri}</p>${d2 ? `<p><b>Ciri ${kelas[kedua]}:</b> ${d2.ciri}</p>` : ""}<p><b>Dipakai untuk:</b> ${d.dipakai}</p>${d.mirip ? `<p><b>Sering tertukar:</b> ${d.mirip}</p>` : ""}</div>` : ""}
     <table class="model"><thead><tr><th>Model</th><th>Tebakan</th><th>Nilai</th><th>Waktu</th></tr></thead><tbody>${tabel}</tbody></table>`));
   $("hasil").hidden = false;
   if (d) { const s = Math.min(sumber.width, sumber.height); $("punya").getContext("2d").drawImage(sumber, (sumber.width - s) / 2, (sumber.height - s) / 2, s, s, 0, 0, 320, 320); }

@@ -128,6 +128,7 @@ Pada 54 foto dari Flickr dan Wikimedia Commons (17 kelas), akurasinya MobileNetV
 ## 6. Keterbatasan
 - Kelas **kemukus** tercampur banyak foto lada hitam, dan sekitar sepertiga kelas **jinten** adalah jintan hitam. Lada hitam bisa ditebak sebagai kemukus.
 - Kelas lada hampir seluruhnya berisi lada putih.
+- **Pala bercangkang hitam bisa ditebak kluwek.** Ini ditemukan saat uji kamera HP: sebagian besar foto latih pala sudah dikupas dan berwarna cokelat, sedangkan warna hitam umum di kelas kluwek. Web menampilkan foto dan ciri pembanding saat tebakan kedua adalah rempah yang mirip.
 - Data latih asam jawa paling sedikit (59 foto).
 - Tebakan bukan dasar untuk menentukan apakah tanaman aman dimakan.
 
