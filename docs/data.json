@@ -1,0 +1,576 @@
+{
+ "kelas": [
+  "adas",
+  "andaliman",
+  "asam jawa",
+  "bawang bombai",
+  "bawang merah",
+  "bawang putih",
+  "biji ketumbar",
+  "bukan rempah",
+  "bunga lawang",
+  "cengkeh",
+  "daun jeruk",
+  "daun kemangi",
+  "daun ketumbar",
+  "daun salam",
+  "jahe",
+  "jinten",
+  "kapulaga",
+  "kayu manis",
+  "kayu secang",
+  "kemiri",
+  "kemukus",
+  "kencur",
+  "kluwek",
+  "kunyit",
+  "lada",
+  "lengkuas",
+  "pala",
+  "saffron",
+  "serai",
+  "vanili",
+  "wijen"
+ ],
+ "info": {
+  "adas": {
+   "latin": "Foeniculum vulgare",
+   "ciri": "Biji ramping berwarna hijau kecokelatan beraroma manis seperti permen karet.",
+   "dipakai": "Roti, kari, dan bumbu masakan berkuah.",
+   "foto": "adas.jpg",
+   "mirip": "jinten"
+  },
+  "andaliman": {
+   "latin": "Zanthoxylum acanthopodium",
+   "ciri": "Butiran kecil bulat berwarna hijau kemerahan yang memberi sensasi kebas di lidah.",
+   "dipakai": "Arsik ikan mas dan bumbu masakan Batak.",
+   "foto": "andaliman.jpg",
+   "mirip": ""
+  },
+  "asam jawa": {
+   "latin": "Tamarindus indica",
+   "ciri": "Polong cokelat berisi daging buah lengket berasa asam.",
+   "dipakai": "Sayur asam, sambal, dan bumbu pepes.",
+   "foto": "asam-jawa.jpg",
+   "mirip": ""
+  },
+  "bawang bombai": {
+   "latin": "Allium cepa",
+   "ciri": "Umbi besar berlapis dengan kulit kuning, cokelat, atau merah.",
+   "dipakai": "Tumisan, sup, steik, dan salad.",
+   "foto": "bawang-bombai.jpg",
+   "mirip": "bawang merah"
+  },
+  "bawang merah": {
+   "latin": "Allium cepa var. aggregatum",
+   "ciri": "Umbi kecil berlapis berwarna merah keunguan, tumbuh berumpun.",
+   "dipakai": "Dasar bumbu hampir semua masakan, termasuk bawang goreng.",
+   "foto": "bawang-merah.jpg",
+   "mirip": "bawang bombai"
+  },
+  "bawang putih": {
+   "latin": "Allium sativum",
+   "ciri": "Umbi bersiung-siung berkulit putih kertas dengan aroma menyengat.",
+   "dipakai": "Bumbu dasar tumisan, goreng, dan sambal.",
+   "foto": "bawang-putih.jpg",
+   "mirip": ""
+  },
+  "biji ketumbar": {
+   "latin": "Coriandrum sativum",
+   "ciri": "Biji kecil bulat berwarna cokelat kekuningan dengan aroma jeruk dan hangat.",
+   "dipakai": "Bumbu halus untuk soto, gulai, dan ayam goreng.",
+   "foto": "biji-ketumbar.jpg",
+   "mirip": "lada"
+  },
+  "bunga lawang": {
+   "latin": "Illicium verum",
+   "ciri": "Buah kering berbentuk bintang berujung delapan, berwarna cokelat tua.",
+   "dipakai": "Kaldu, semur, dan rempah masakan berkuah.",
+   "foto": "bunga-lawang.jpg",
+   "mirip": ""
+  },
+  "cengkeh": {
+   "latin": "Syzygium aromaticum",
+   "ciri": "Kuncup bunga kering kecil berwarna cokelat tua, berbentuk paku, aroma tajam.",
+   "dipakai": "Bumbu kaldu, semur, kue, dan rokok kretek.",
+   "foto": "cengkeh.jpg",
+   "mirip": ""
+  },
+  "daun jeruk": {
+   "latin": "Citrus hystrix",
+   "ciri": "Daun hijau tua mengilap berbentuk dua ruas seperti angka delapan.",
+   "dipakai": "Soto, sambal matah, tom yum, dan pepes.",
+   "foto": "daun-jeruk.jpg",
+   "mirip": ""
+  },
+  "daun kemangi": {
+   "latin": "Ocimum × africanum",
+   "ciri": "Daun hijau kecil dan tipis dengan aroma segar seperti lemon.",
+   "dipakai": "Lalapan, pepes, dan rica-rica.",
+   "foto": "daun-kemangi.jpg",
+   "mirip": ""
+  },
+  "daun ketumbar": {
+   "latin": "Coriandrum sativum",
+   "ciri": "Daun hijau bergerigi halus dengan aroma segar yang khas.",
+   "dipakai": "Taburan segar pada soto, sup, dan salad.",
+   "foto": "daun-ketumbar.jpg",
+   "mirip": "seledri, peterseli"
+  },
+  "daun salam": {
+   "latin": "Syzygium polyanthum",
+   "ciri": "Daun hijau lonjong dengan ujung meruncing dan aroma lembut.",
+   "dipakai": "Semur, gulai, nasi uduk, dan sayur.",
+   "foto": "daun-salam.jpg",
+   "mirip": "daun jeruk"
+  },
+  "jahe": {
+   "latin": "Zingiber officinale",
+   "ciri": "Rimpang bercabang berkulit cokelat muda, daging kuning pucat, rasa pedas hangat.",
+   "dipakai": "Wedang jahe, tumisan, dan penghilang bau amis pada daging atau ikan.",
+   "foto": "jahe.jpg",
+   "mirip": "kencur, lengkuas, kunyit"
+  },
+  "jinten": {
+   "latin": "Cuminum cyminum",
+   "ciri": "Biji ramping cokelat keabu-abuan dengan aroma hangat dan tanah.",
+   "dipakai": "Sate, gulai, kari, dan bumbu kambing.",
+   "foto": "jinten.jpg",
+   "mirip": "adas"
+  },
+  "kapulaga": {
+   "latin": "Amomum compactum, Elettaria cardamomum",
+   "ciri": "Buah kecil bulat berwarna putih krem (kapulaga jawa) atau polong hijau (kapulaga sabrang).",
+   "dipakai": "Gulai, teh rempah, dan kue.",
+   "foto": "kapulaga.jpg",
+   "mirip": ""
+  },
+  "kayu manis": {
+   "latin": "Cinnamomum burmannii",
+   "ciri": "Kulit kayu kering yang menggulung, cokelat kemerahan, aroma manis hangat.",
+   "dipakai": "Kolak, wedang, kue, dan semur.",
+   "foto": "kayu-manis.jpg",
+   "mirip": ""
+  },
+  "kayu secang": {
+   "latin": "Biancaea sappan",
+   "ciri": "Serpihan kayu kering berwarna cokelat kemerahan.",
+   "dipakai": "Direbus menjadi wedang secang berwarna merah.",
+   "foto": "kayu-secang.jpg",
+   "mirip": ""
+  },
+  "kemiri": {
+   "latin": "Aleurites moluccanus",
+   "ciri": "Biji bulat berminyak berwarna krem dengan cangkang keras.",
+   "dipakai": "Penebal bumbu halus untuk opor, sambal, dan gulai. Masak atau sangrai dulu sebelum dihaluskan.",
+   "foto": "kemiri.jpg",
+   "mirip": ""
+  },
+  "kemukus": {
+   "latin": "Piper cubeba",
+   "ciri": "Butiran bulat cokelat kehitaman dengan tangkai kecil seperti ekor.",
+   "dipakai": "Bumbu terbatas dalam masakan tradisional dan ramuan.",
+   "foto": "kemukus.jpg",
+   "mirip": "lada hitam"
+  },
+  "kencur": {
+   "latin": "Kaempferia galanga",
+   "ciri": "Rimpang kecil dan gemuk, kulit cokelat muda, daging putih, aroma tajam khas.",
+   "dipakai": "Bumbu pecel, urap, dan lotek.",
+   "foto": "kencur.jpg",
+   "mirip": "jahe, kunyit, lengkuas"
+  },
+  "kluwek": {
+   "latin": "Pangium edule",
+   "ciri": "Biji besar bercangkang keras cokelat keabu-abuan dengan isi hitam yang lunak.",
+   "dipakai": "Rawon dan brongkos. Pakai kluwek yang sudah difermentasi, karena biji mentahnya beracun.",
+   "foto": "kluwek.jpg",
+   "mirip": "pala"
+  },
+  "kunyit": {
+   "latin": "Curcuma longa",
+   "ciri": "Rimpang berdaging oranye-kuning terang dengan aroma tanah yang hangat.",
+   "dipakai": "Soto, nasi kuning, gulai, kari, dan pewarna alami makanan.",
+   "foto": "kunyit.jpg",
+   "mirip": "jahe, kencur"
+  },
+  "lada": {
+   "latin": "Piper nigrum",
+   "ciri": "Butiran kecil bulat. Di data latih, kelas ini hampir seluruhnya lada putih.",
+   "dipakai": "Penambah rasa pedas hangat pada hampir semua masakan.",
+   "foto": "lada.jpg",
+   "mirip": "biji ketumbar"
+  },
+  "lengkuas": {
+   "latin": "Alpinia galanga",
+   "ciri": "Rimpang keras berserat, kulit krem kemerahan, aroma segar menyerupai pinus.",
+   "dipakai": "Memarkan lalu masukkan ke soto, rendang, gulai, dan opor.",
+   "foto": "lengkuas.jpg",
+   "mirip": "jahe, kencur"
+  },
+  "pala": {
+   "latin": "Myristica fragrans",
+   "ciri": "Biji bulat lonjong berwarna cokelat dengan guratan, aroma hangat dan manis.",
+   "dipakai": "Sup, kue, dan manisan pala dari Maluku.",
+   "foto": "pala.jpg",
+   "mirip": "kluwek"
+  },
+  "saffron": {
+   "latin": "Crocus sativus",
+   "ciri": "Benang sari merah tua yang halus, memberi warna kuning keemasan.",
+   "dipakai": "Nasi briyani, nasi kebuli, dan kue mewah.",
+   "foto": "saffron.jpg",
+   "mirip": "kasumba (safflower)"
+  },
+  "serai": {
+   "latin": "Cymbopogon citratus",
+   "ciri": "Batang putih keunguan berlapis dengan aroma segar seperti lemon.",
+   "dipakai": "Memarkan batangnya untuk soto, gulai, sayur, dan teh serai.",
+   "foto": "serai.jpg",
+   "mirip": ""
+  },
+  "vanili": {
+   "latin": "Vanilla planifolia",
+   "ciri": "Polong panjang ramping berwarna cokelat gelap hingga hitam dengan aroma manis.",
+   "dipakai": "Pengharum kue, puding, dan es krim.",
+   "foto": "vanili.jpg",
+   "mirip": ""
+  },
+  "wijen": {
+   "latin": "Sesamum indicum",
+   "ciri": "Biji sangat kecil, pipih, berwarna putih atau hitam.",
+   "dipakai": "Taburan kue dan roti, serta bahan minyak wijen.",
+   "foto": "wijen.jpg",
+   "mirip": ""
+  }
+ },
+ "contoh": [
+  {
+   "nama": "jahe",
+   "file": "jahe.jpg"
+  },
+  {
+   "nama": "lengkuas",
+   "file": "lengkuas.jpg"
+  },
+  {
+   "nama": "kencur",
+   "file": "kencur.jpg"
+  },
+  {
+   "nama": "kunyit",
+   "file": "kunyit.jpg"
+  },
+  {
+   "nama": "daun jeruk",
+   "file": "daun-jeruk.jpg"
+  },
+  {
+   "nama": "bukan rempah",
+   "file": "bukan-rempah.jpg"
+  }
+ ],
+ "metrik": {
+  "mobilenetv2": {
+   "semua": {
+    "akurasi": 0.9502688172043011,
+    "presisi": 0.9519718064388472,
+    "recall": 0.950268817204301,
+    "f1": 0.9502012110201908,
+    "top3": 0.9879032258064516
+   },
+   "label_bersih": {
+    "akurasi": 0.9607293127629734,
+    "presisi": 0.9627349142987291,
+    "recall": 0.9613036799572565,
+    "f1": 0.9610732902556859,
+    "top3": 0.9901823281907434
+   },
+   "validasi": {
+    "akurasi": 0.9435483870967742,
+    "presisi": 0.9475024785613846,
+    "recall": 0.9435483870967742,
+    "f1": 0.9435808685183054,
+    "top3": 0.9852150537634409
+   },
+   "akurasi_sebelum_dikecilkan": 0.9502688172043011,
+   "ukuran_mb": 9.184031,
+   "ms_per_gambar_cpu": 1.9099249970167875
+  },
+  "resnet50": {
+   "semua": {
+    "akurasi": 0.9583333333333334,
+    "presisi": 0.9604038208947044,
+    "recall": 0.9583333333333333,
+    "f1": 0.9582239997891526,
+    "top3": 0.9919354838709677
+   },
+   "label_bersih": {
+    "akurasi": 0.9663394109396914,
+    "presisi": 0.9670113640450246,
+    "recall": 0.9666747114503075,
+    "f1": 0.9658704593440002,
+    "top3": 0.9957924263674615
+   },
+   "validasi": {
+    "akurasi": 0.9475806451612904,
+    "presisi": 0.949124183177479,
+    "recall": 0.9475806451612905,
+    "f1": 0.9477290927710645,
+    "top3": 0.9865591397849462
+   },
+   "akurasi_sebelum_dikecilkan": 0.9583333333333334,
+   "ukuran_mb": 24.155216,
+   "ms_per_gambar_cpu": 7.640135003020987
+  },
+  "gabungan": {
+   "semua": {
+    "akurasi": 0.9650537634408602,
+    "presisi": 0.9668995987649563,
+    "recall": 0.9650537634408601,
+    "f1": 0.9650239498199871,
+    "top3": 0.9932795698924731
+   },
+   "label_bersih": {
+    "akurasi": 0.9747545582047685,
+    "presisi": 0.9764249409621079,
+    "recall": 0.9751703065517933,
+    "f1": 0.975095167249961,
+    "top3": 0.9957924263674615
+   },
+   "validasi": {
+    "akurasi": 0.9583333333333334,
+    "presisi": 0.960454587488248,
+    "recall": 0.9583333333333334,
+    "f1": 0.958573146807266,
+    "top3": 0.9905913978494624
+   }
+  },
+  "batas_yakin": {
+   "batas": 0.7400000000000004,
+   "bagian_uji_lolos": 0.9354838709677419,
+   "akurasi_uji_lolos": 0.9827586206896551,
+   "akurasi_uji_di_bawah": 0.7083333333333334
+  },
+  "selisih_resnet_minus_mobilenet": {
+   "akurasi": 0.008064516129032251,
+   "rentang95": [
+    -0.005376344086021501,
+    0.021505376344086113
+   ]
+  },
+  "uji_bingkai": {
+   "mobilenetv2_hitam": {
+    "foto": 686,
+    "jadi_bukan_rempah": 0.0029154518950437317,
+    "berubah": 0.021865889212827987
+   },
+   "mobilenetv2_putih": {
+    "foto": 686,
+    "jadi_bukan_rempah": 0.0014577259475218659,
+    "berubah": 0.021865889212827987
+   },
+   "resnet50_hitam": {
+    "foto": 690,
+    "jadi_bukan_rempah": 0.0,
+    "berubah": 0.02608695652173913
+   },
+   "resnet50_putih": {
+    "foto": 690,
+    "jadi_bukan_rempah": 0.0,
+    "berubah": 0.02753623188405797
+   }
+  },
+  "kontrol_acak": {
+   "nama": "mobilenetv2",
+   "lr": 0.0003,
+   "epoch": 25,
+   "acak": true,
+   "f1_validasi_terbaik": 0.9575384390947264,
+   "detik": 228,
+   "alat": "NVIDIA GeForce RTX 5050 Laptop GPU",
+   "akurasi_uji_acak": 0.9717742204666138,
+   "f1_uji_acak": 0.9723119663412726
+  },
+  "suhu": {
+   "mobilenetv2": 0.6000000000000003,
+   "resnet50": 0.7000000000000004
+  },
+  "jumlah_uji": 744
+ },
+ "temuan": [
+  {
+   "judul": "Foto kembar membuat nilai terlihat lebih tinggi",
+   "isi": "Banyak foto di dataset ini sama, hanya diperbesar atau dicermin. Dengan pembagian acak biasa, MobileNetV2 mendapat <strong>97,2%</strong>. Setelah foto kembar dipisahkan, nilainya <strong>95,0%</strong>. Angka kedua lebih jujur."
+  },
+  {
+   "judul": "Model kecil atau besar?",
+   "isi": "Selisih akurasi ResNet50 dan MobileNetV2 adalah <strong>0,8 poin</strong>. Dengan 744 foto uji, selisih sekecil ini bisa saja kebetulan. MobileNetV2 lebih kecil dan cepat, jadi dipakai untuk kamera langsung."
+  },
+  {
+   "judul": "Yang masih sering tertukar",
+   "isi": "Kelas dengan F1 terendah adalah biji ketumbar, adas, dan kunyit. Dari 744 foto uji, gabungan kedua model salah 26 kali. Kesalahannya tersebar; yang berulang hanya jinten ditebak adas (2 foto)."
+  },
+  {
+   "judul": "Boleh menjawab belum yakin",
+   "isi": "Jika nilai gabungan di bawah 74%, halaman ini berkata belum yakin. Tebakan yang lolos batas benar <strong>98,3%</strong>, dan itu mencakup 93,5% foto uji."
+  }
+ ],
+ "per_kelas": [
+  {
+   "kelas": "bawang putih",
+   "m": 0.9796,
+   "r": 1.0
+  },
+  {
+   "kelas": "bawang merah",
+   "m": 1.0,
+   "r": 0.9787
+  },
+  {
+   "kelas": "bawang bombai",
+   "m": 1.0,
+   "r": 0.9796
+  },
+  {
+   "kelas": "jahe",
+   "m": 0.9787,
+   "r": 0.9796
+  },
+  {
+   "kelas": "vanili",
+   "m": 1.0,
+   "r": 1.0
+  },
+  {
+   "kelas": "saffron",
+   "m": 1.0,
+   "r": 1.0
+  },
+  {
+   "kelas": "kemukus",
+   "m": 1.0,
+   "r": 0.96
+  },
+  {
+   "kelas": "serai",
+   "m": 1.0,
+   "r": 1.0
+  },
+  {
+   "kelas": "daun jeruk",
+   "m": 0.9796,
+   "r": 1.0
+  },
+  {
+   "kelas": "kluwek",
+   "m": 0.9362,
+   "r": 0.9796
+  },
+  {
+   "kelas": "pala",
+   "m": 0.9412,
+   "r": 1.0
+  },
+  {
+   "kelas": "daun kemangi",
+   "m": 0.9796,
+   "r": 0.96
+  },
+  {
+   "kelas": "asam jawa",
+   "m": 1.0,
+   "r": 0.9787
+  },
+  {
+   "kelas": "daun ketumbar",
+   "m": 0.9787,
+   "r": 0.9787
+  },
+  {
+   "kelas": "andaliman",
+   "m": 0.96,
+   "r": 0.9388
+  },
+  {
+   "kelas": "kayu manis",
+   "m": 0.96,
+   "r": 0.9796
+  },
+  {
+   "kelas": "lada",
+   "m": 0.9388,
+   "r": 0.92
+  },
+  {
+   "kelas": "lengkuas",
+   "m": 0.9362,
+   "r": 0.9796
+  },
+  {
+   "kelas": "bukan rempah",
+   "m": 0.8936,
+   "r": 0.9388
+  },
+  {
+   "kelas": "bunga lawang",
+   "m": 0.9362,
+   "r": 0.9787
+  },
+  {
+   "kelas": "kayu secang",
+   "m": 0.9565,
+   "r": 0.9565
+  },
+  {
+   "kelas": "kemiri",
+   "m": 0.9565,
+   "r": 0.9565
+  },
+  {
+   "kelas": "kapulaga",
+   "m": 0.898,
+   "r": 0.88
+  },
+  {
+   "kelas": "wijen",
+   "m": 0.9362,
+   "r": 0.9362
+  },
+  {
+   "kelas": "jinten",
+   "m": 0.8936,
+   "r": 0.8889
+  },
+  {
+   "kelas": "daun salam",
+   "m": 0.9362,
+   "r": 0.9362
+  },
+  {
+   "kelas": "cengkeh",
+   "m": 0.9333,
+   "r": 0.9333
+  },
+  {
+   "kelas": "kencur",
+   "m": 0.8696,
+   "r": 0.9091
+  },
+  {
+   "kelas": "kunyit",
+   "m": 0.9231,
+   "r": 0.9412
+  },
+  {
+   "kelas": "adas",
+   "m": 0.88,
+   "r": 0.92
+  },
+  {
+   "kelas": "biji ketumbar",
+   "m": 0.875,
+   "r": 0.9167
+  }
+ ]
+}

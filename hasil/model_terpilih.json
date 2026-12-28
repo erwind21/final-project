@@ -1,0 +1,22 @@
+{
+ "mobilenetv2": {
+  "nama": "mobilenetv2",
+  "lr": 0.0003,
+  "epoch": 25,
+  "acak": false,
+  "f1_validasi_terbaik": 0.9435808685183054,
+  "detik": 253,
+  "alat": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "file": "mobilenetv2_lr0.0003"
+ },
+ "resnet50": {
+  "nama": "resnet50",
+  "lr": 0.0001,
+  "epoch": 25,
+  "acak": false,
+  "f1_validasi_terbaik": 0.9505198107642457,
+  "detik": 396,
+  "alat": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "file": "resnet50_lr0.0001"
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "info": {
+  "nama": "resnet50",
+  "lr": 0.0001,
+  "epoch": 25,
+  "acak": false,
+  "f1_validasi_terbaik": 0.9505198107642457,
+  "detik": 396,
+  "alat": "NVIDIA GeForce RTX 5050 Laptop GPU"
+ },
+ "riwayat": [
+  {
+   "epoch": 1,
+   "tahap": 1,
+   "loss_latih": 2.5115156466806763,
+   "akurasi_latih": 0.4874941009910335,
+   "loss_validasi": 1.2853355407714844,
+   "akurasi_validasi": 0.7526881694793701,
+   "f1_validasi": 0.7513211678420728
+  },
+  {
+   "epoch": 2,
+   "tahap": 1,
+   "loss_latih": 1.3746948656241473,
+   "akurasi_latih": 0.8183105238319962,
+   "loss_validasi": 0.9219685196876526,
+   "akurasi_validasi": 0.8225806355476379,
+   "f1_validasi": 0.8230370413588304
+  },
+  {
+   "epoch": 3,
+   "tahap": 1,
+   "loss_latih": 1.2329772143163678,
+   "akurasi_latih": 0.8600755073147711,
+   "loss_validasi": 0.8816739320755005,
+   "akurasi_validasi": 0.8279569745063782,
+   "f1_validasi": 0.8281870911234946
+  },
+  {
+   "epoch": 4,
+   "tahap": 2,
+   "loss_latih": 1.1588721922288925,
+   "akurasi_latih": 0.8676262387918829,
+   "loss_validasi": 0.5860676765441895,
+   "akurasi_validasi": 0.8763440847396851,
+   "f1_validasi": 0.8762013348283916
+  },
+  {
+   "epoch": 5,
+   "tahap": 2,
+   "loss_latih": 1.0852413995471863,
+   "akurasi_latih": 0.890750353940538,
+   "loss_validasi": 0.4680200517177582,
+   "akurasi_validasi": 0.8870967626571655,
+   "f1_validasi": 0.8864774842649862
+  },
+  {
+   "epoch": 6,
+   "tahap": 2,
+   "loss_latih": 1.0342573054053976,
+   "akurasi_latih": 0.9089193015573384,
+   "loss_validasi": 0.4583362340927124,
+   "akurasi_validasi": 0.8884408473968506,
+   "f1_validasi": 0.8896899688556751
+  },
+  {
+   "epoch": 7,
+   "tahap": 2,
+   "loss_latih": 0.9936908691657382,
+   "akurasi_latih": 0.9145823501651722,
+   "loss_validasi": 0.43256211280822754,
+   "akurasi_validasi": 0.9126344323158264,
+   "f1_validasi": 0.9120328056139234
+  },
+  {
+   "epoch": 8,
+   "tahap": 2,
+   "loss_latih": 0.9497185552272104,
+   "akurasi_latih": 0.9256724870221803,
+   "loss_validasi": 0.4183494448661804,
+   "akurasi_validasi": 0.9005376100540161,
+   "f1_validasi": 0.9000984352667608
+  },
+  {
+   "epoch": 9,
+   "tahap": 2,
+   "loss_latih": 0.9187005887114816,
+   "akurasi_latih": 0.9322793770646531,
+   "loss_validasi": 0.3871036767959595,
+   "akurasi_validasi": 0.9206989407539368,
+   "f1_validasi": 0.9211163030727822
+  },
+  {
+   "epoch": 10,
+   "tahap": 2,
+   "loss_latih": 0.8878661715348637,
+   "akurasi_latih": 0.9440773949976404,
+   "loss_validasi": 0.3871842622756958,
+   "akurasi_validasi": 0.9126344323158264,
+   "f1_validasi": 0.9144461329592652
+  },
+  {
+   "epoch": 11,
+   "tahap": 2,
+   "loss_latih": 0.8667300099075375,
+   "akurasi_latih": 0.9469089193015573,
+   "loss_validasi": 0.3999110460281372,
+   "akurasi_validasi": 0.9153226017951965,
+   "f1_validasi": 0.9153165555184788
+  },
+  {
+   "epoch": 12,
+   "tahap": 2,
+   "loss_latih": 0.8386070079654947,
+   "akurasi_latih": 0.9584709768758849,
+   "loss_validasi": 0.39134371280670166,
+   "akurasi_validasi": 0.9274193644523621,
+   "f1_validasi": 0.9274078649288389
+  },
+  {
+   "epoch": 13,
+   "tahap": 2,
+   "loss_latih": 0.8325279484159713,
+   "akurasi_latih": 0.9591788579518641,
+   "loss_validasi": 0.4049146771430969,
+   "akurasi_validasi": 0.9018816947937012,
+   "f1_validasi": 0.9019718475327112
+  },
+  {
+   "epoch": 14,
+   "tahap": 2,
+   "loss_latih": 0.8093328946263456,
+   "akurasi_latih": 0.9622463426144408,
+   "loss_validasi": 0.3579798936843872,
+   "akurasi_validasi": 0.9368279576301575,
+   "f1_validasi": 0.9372059598426209
+  },
+  {
+   "epoch": 15,
+   "tahap": 2,
+   "loss_latih": 0.7884564477354359,
+   "akurasi_latih": 0.9719207173194904,
+   "loss_validasi": 0.3534829020500183,
+   "akurasi_validasi": 0.926075279712677,
+   "f1_validasi": 0.9260165589747217
+  },
+  {
+   "epoch": 16,
+   "tahap": 2,
+   "loss_latih": 0.7753120172186919,
+   "akurasi_latih": 0.9754601226993865,
+   "loss_validasi": 0.3081211447715759,
+   "akurasi_validasi": 0.9395161271095276,
+   "f1_validasi": 0.9395440409460314
+  },
+  {
+   "epoch": 17,
+   "tahap": 2,
+   "loss_latih": 0.7644578081754763,
+   "akurasi_latih": 0.975932043416706,
+   "loss_validasi": 0.35100600123405457,
+   "akurasi_validasi": 0.9327957034111023,
+   "f1_validasi": 0.9333304684890895
+  },
+  {
+   "epoch": 18,
+   "tahap": 2,
+   "loss_latih": 0.7479372219467794,
+   "akurasi_latih": 0.9823029731005191,
+   "loss_validasi": 0.3373311460018158,
+   "akurasi_validasi": 0.9314516186714172,
+   "f1_validasi": 0.9313722103684361
+  },
+  {
+   "epoch": 19,
+   "tahap": 2,
+   "loss_latih": 0.7363930617148384,
+   "akurasi_latih": 0.9863142991977348,
+   "loss_validasi": 0.3137059211730957,
+   "akurasi_validasi": 0.9368279576301575,
+   "f1_validasi": 0.9368338445618644
+  },
+  {
+   "epoch": 20,
+   "tahap": 2,
+   "loss_latih": 0.7271669018431731,
+   "akurasi_latih": 0.9882019820670127,
+   "loss_validasi": 0.31418895721435547,
+   "akurasi_validasi": 0.9422042965888977,
+   "f1_validasi": 0.9422683212468596
+  },
+  {
+   "epoch": 21,
+   "tahap": 2,
+   "loss_latih": 0.7250470606264724,
+   "akurasi_latih": 0.987966021708353,
+   "loss_validasi": 0.2995368242263794,
+   "akurasi_validasi": 0.9462365508079529,
+   "f1_validasi": 0.9463711831902347
+  },
+  {
+   "epoch": 22,
+   "tahap": 2,
+   "loss_latih": 0.7204506387683568,
+   "akurasi_latih": 0.9905615856536102,
+   "loss_validasi": 0.3016716241836548,
+   "akurasi_validasi": 0.9502688050270081,
+   "f1_validasi": 0.9505198107642457
+  },
+  {
+   "epoch": 23,
+   "tahap": 2,
+   "loss_latih": 0.7120566692707841,
+   "akurasi_latih": 0.9922133081642284,
+   "loss_validasi": 0.2980586588382721,
+   "akurasi_validasi": 0.9502688050270081,
+   "f1_validasi": 0.9503652522451492
+  },
+  {
+   "epoch": 24,
+   "tahap": 2,
+   "loss_latih": 0.7141731761715895,
+   "akurasi_latih": 0.9924492685228882,
+   "loss_validasi": 0.29518982768058777,
+   "akurasi_validasi": 0.948924720287323,
+   "f1_validasi": 0.9490217498476219
+  },
+  {
+   "epoch": 25,
+   "tahap": 2,
+   "loss_latih": 0.7178667829868196,
+   "akurasi_latih": 0.989853704577631,
+   "loss_validasi": 0.29659754037857056,
+   "akurasi_validasi": 0.948924720287323,
+   "f1_validasi": 0.9490217498476219
+  }
+ ]
+}

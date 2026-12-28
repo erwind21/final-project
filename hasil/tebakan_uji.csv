@@ -1,0 +1,745 @@
+file,kelas,cek_label,mobilenetv2,resnet50,gabungan,yakin
+adas/00002.jpg,adas,,adas,adas,adas,0.9927
+adas/00003.jpg,adas,,adas,adas,adas,0.9946
+adas/00004.jpg,adas,,adas,adas,adas,0.957
+adas/00016.jpg,adas,,adas,adas,adas,0.9918
+adas/00028.jpg,adas,,adas,adas,adas,0.9907
+adas/00032.jpg,adas,,adas,adas,adas,0.9959
+adas/00033.jpg,adas,,adas,adas,adas,0.9968
+adas/00042.jpg,adas,,adas,adas,adas,0.9954
+adas/00058.jpg,adas,,adas,adas,adas,0.9057
+adas/00063.jpg,adas,,adas,adas,adas,0.9959
+adas/00091.jpg,adas,,adas,adas,adas,0.9925
+adas/00099.jpg,adas,,adas,adas,adas,0.987
+adas/00102.jpg,adas,,adas,adas,adas,0.9955
+adas/00107.jpg,adas,,adas,adas,adas,0.9003
+adas/00116.jpg,adas,,adas,adas,adas,0.9849
+adas/00120.jpg,adas,,adas,adas,adas,0.9953
+adas/00128.jpg,adas,,adas,adas,adas,0.9962
+adas/00135.jpg,adas,salah,jinten,adas,adas,0.5511
+adas/00136.jpg,adas,ragu,adas,adas,adas,0.8414
+adas/00147.jpg,adas,,adas,adas,adas,0.992
+adas/00150.jpg,adas,,adas,adas,adas,0.9959
+adas/00157.jpg,adas,,adas,adas,adas,0.9792
+adas/00162.jpg,adas,,adas,adas,adas,0.9765
+adas/00176.jpg,adas,salah,jinten,jinten,jinten,0.9374
+andaliman/00210.jpg,andaliman,,andaliman,andaliman,andaliman,0.994
+andaliman/00213.jpg,andaliman,,andaliman,andaliman,andaliman,0.9948
+andaliman/00221.jpg,andaliman,,andaliman,andaliman,andaliman,0.9942
+andaliman/00227.jpg,andaliman,,andaliman,andaliman,andaliman,0.9984
+andaliman/00232.jpg,andaliman,,andaliman,andaliman,andaliman,0.989
+andaliman/00261.jpg,andaliman,,andaliman,andaliman,andaliman,0.985
+andaliman/00267.jpg,andaliman,,andaliman,andaliman,andaliman,0.9803
+andaliman/00274.jpg,andaliman,,andaliman,kemukus,andaliman,0.5801
+andaliman/00283.jpg,andaliman,,andaliman,andaliman,andaliman,0.9988
+andaliman/00287.jpg,andaliman,,andaliman,andaliman,andaliman,0.996
+andaliman/00288.jpg,andaliman,,andaliman,andaliman,andaliman,0.9755
+andaliman/00307.jpg,andaliman,,andaliman,andaliman,andaliman,0.9949
+andaliman/00314.jpg,andaliman,,andaliman,andaliman,andaliman,0.9879
+andaliman/00316.jpg,andaliman,,andaliman,andaliman,andaliman,0.99
+andaliman/00321.jpg,andaliman,,andaliman,andaliman,andaliman,0.8616
+andaliman/00322.jpg,andaliman,,andaliman,andaliman,andaliman,0.9561
+andaliman/00348.jpg,andaliman,,andaliman,andaliman,andaliman,0.9967
+andaliman/00354.jpg,andaliman,,andaliman,andaliman,andaliman,0.4694
+andaliman/00355.jpg,andaliman,,andaliman,andaliman,andaliman,0.9857
+andaliman/00369.jpg,andaliman,,andaliman,andaliman,andaliman,0.9953
+andaliman/00373.jpg,andaliman,,andaliman,andaliman,andaliman,0.8805
+andaliman/00375.jpg,andaliman,,andaliman,andaliman,andaliman,0.9957
+andaliman/00397.jpg,andaliman,,andaliman,andaliman,andaliman,0.9906
+andaliman/00402.jpg,andaliman,,andaliman,andaliman,andaliman,0.9977
+asam jawa/00424.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9974
+asam jawa/00428.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9959
+asam jawa/00439.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.991
+asam jawa/00448.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9919
+asam jawa/00472.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.982
+asam jawa/00474.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9983
+asam jawa/00476.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9301
+asam jawa/00487.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9917
+asam jawa/00489.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9895
+asam jawa/00492.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.8465
+asam jawa/00500.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9814
+asam jawa/00501.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9885
+asam jawa/00505.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9982
+asam jawa/00513.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9846
+asam jawa/00514.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9854
+asam jawa/00516.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9928
+asam jawa/00518.jpg,asam jawa,,asam jawa,kluwek,kluwek,0.4044
+asam jawa/00520.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9489
+asam jawa/00526.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9951
+asam jawa/00527.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9892
+asam jawa/00528.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9972
+asam jawa/00530.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9941
+asam jawa/00532.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.9963
+asam jawa/00534.jpg,asam jawa,,asam jawa,asam jawa,asam jawa,0.8735
+bawang bombai/00542.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9935
+bawang bombai/00546.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9852
+bawang bombai/00547.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9921
+bawang bombai/00553.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9935
+bawang bombai/00564.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9919
+bawang bombai/00575.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9879
+bawang bombai/00583.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9947
+bawang bombai/00587.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9913
+bawang bombai/00588.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9932
+bawang bombai/00591.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9914
+bawang bombai/00611.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9926
+bawang bombai/00612.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9912
+bawang bombai/00623.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9909
+bawang bombai/00629.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9694
+bawang bombai/00638.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9904
+bawang bombai/00644.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9959
+bawang bombai/00649.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9926
+bawang bombai/00659.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9908
+bawang bombai/00669.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.993
+bawang bombai/00675.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.994
+bawang bombai/00683.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9942
+bawang bombai/00696.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9953
+bawang bombai/00722.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9903
+bawang bombai/00726.jpg,bawang bombai,,bawang bombai,bawang bombai,bawang bombai,0.9908
+bawang merah/00756.jpg,bawang merah,,bawang merah,bawang bombai,bawang merah,0.6001
+bawang merah/00758.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9843
+bawang merah/00764.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9838
+bawang merah/00772.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9946
+bawang merah/00775.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.969
+bawang merah/00777.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9917
+bawang merah/00785.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9898
+bawang merah/00789.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9874
+bawang merah/00801.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9926
+bawang merah/00811.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9954
+bawang merah/00825.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9956
+bawang merah/00831.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9952
+bawang merah/00832.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9699
+bawang merah/00837.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9952
+bawang merah/00838.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9938
+bawang merah/00844.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9918
+bawang merah/00848.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9944
+bawang merah/00860.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9944
+bawang merah/00886.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9915
+bawang merah/00905.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9951
+bawang merah/00906.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9904
+bawang merah/00911.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9946
+bawang merah/00936.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.99
+bawang merah/00944.jpg,bawang merah,,bawang merah,bawang merah,bawang merah,0.9932
+bawang putih/00965.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9944
+bawang putih/00976.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9976
+bawang putih/00984.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9934
+bawang putih/00988.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9857
+bawang putih/00989.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9971
+bawang putih/00992.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.8676
+bawang putih/00997.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9931
+bawang putih/01000.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9881
+bawang putih/01007.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9971
+bawang putih/01008.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.995
+bawang putih/01019.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9894
+bawang putih/01033.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9921
+bawang putih/01035.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9912
+bawang putih/01053.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9957
+bawang putih/01059.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9962
+bawang putih/01064.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9965
+bawang putih/01069.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9935
+bawang putih/01077.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9948
+bawang putih/01106.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9958
+bawang putih/01115.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9853
+bawang putih/01118.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9943
+bawang putih/01122.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.994
+bawang putih/01130.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9829
+bawang putih/01132.jpg,bawang putih,,bawang putih,bawang putih,bawang putih,0.9954
+biji ketumbar/01160.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9878
+biji ketumbar/01162.jpg,biji ketumbar,,kapulaga,biji ketumbar,biji ketumbar,0.6937
+biji ketumbar/01165.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9948
+biji ketumbar/01176.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9234
+biji ketumbar/01192.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9925
+biji ketumbar/01197.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9051
+biji ketumbar/01201.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9797
+biji ketumbar/01208.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9943
+biji ketumbar/01219.jpg,biji ketumbar,,kapulaga,kapulaga,kapulaga,0.8781
+biji ketumbar/01237.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9931
+biji ketumbar/01252.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9642
+biji ketumbar/01256.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.8354
+biji ketumbar/01274.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9083
+biji ketumbar/01277.jpg,biji ketumbar,salah,lada,lada,lada,0.542
+biji ketumbar/01282.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9542
+biji ketumbar/01290.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9773
+biji ketumbar/01291.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9964
+biji ketumbar/01295.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9638
+biji ketumbar/01298.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9824
+biji ketumbar/01304.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9882
+biji ketumbar/01316.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9884
+biji ketumbar/01351.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.8829
+biji ketumbar/01354.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.9906
+biji ketumbar/01361.jpg,biji ketumbar,,biji ketumbar,biji ketumbar,biji ketumbar,0.8755
+bukan rempah/01375.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9917
+bukan rempah/01384.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9855
+bukan rempah/01391.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9987
+bukan rempah/01400.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9889
+bukan rempah/01409.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9913
+bukan rempah/01437.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9294
+bukan rempah/01445.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.4942
+bukan rempah/01447.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9036
+bukan rempah/01448.jpg,bukan rempah,,kunyit,kunyit,kunyit,0.6392
+bukan rempah/01449.jpg,bukan rempah,,kencur,bukan rempah,bukan rempah,0.6342
+bukan rempah/01462.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.8255
+bukan rempah/01485.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9863
+bukan rempah/01486.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.914
+bukan rempah/01491.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.98
+bukan rempah/01496.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9734
+bukan rempah/01499.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9427
+bukan rempah/01502.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.98
+bukan rempah/01521.jpg,bukan rempah,,bawang putih,bukan rempah,bukan rempah,0.509
+bukan rempah/01523.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9905
+bukan rempah/01533.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9973
+bukan rempah/01536.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9874
+bukan rempah/01554.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9882
+bukan rempah/01556.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9953
+bukan rempah/01571.jpg,bukan rempah,,bukan rempah,bukan rempah,bukan rempah,0.9937
+bunga lawang/01576.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.989
+bunga lawang/01578.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9987
+bunga lawang/01581.jpg,bunga lawang,,bukan rempah,bukan rempah,bukan rempah,0.8443
+bunga lawang/01590.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.8629
+bunga lawang/01594.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9958
+bunga lawang/01606.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9976
+bunga lawang/01615.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9927
+bunga lawang/01622.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9812
+bunga lawang/01632.jpg,bunga lawang,,pala,bunga lawang,pala,0.2253
+bunga lawang/01634.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9968
+bunga lawang/01640.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9713
+bunga lawang/01646.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.996
+bunga lawang/01647.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9884
+bunga lawang/01668.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9962
+bunga lawang/01679.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9983
+bunga lawang/01683.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.7665
+bunga lawang/01706.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9977
+bunga lawang/01707.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9694
+bunga lawang/01711.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9976
+bunga lawang/01716.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9926
+bunga lawang/01741.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9964
+bunga lawang/01745.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.8256
+bunga lawang/01748.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9909
+bunga lawang/01765.jpg,bunga lawang,,bunga lawang,bunga lawang,bunga lawang,0.9949
+cengkeh/01803.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9959
+cengkeh/01809.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.994
+cengkeh/01812.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.8061
+cengkeh/01826.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9903
+cengkeh/01832.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9917
+cengkeh/01859.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.938
+cengkeh/01870.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9765
+cengkeh/01873.jpg,cengkeh,,bunga lawang,kayu manis,kayu manis,0.4542
+cengkeh/01877.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9961
+cengkeh/01881.jpg,cengkeh,,andaliman,bukan rempah,andaliman,0.2151
+cengkeh/01885.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9853
+cengkeh/01896.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9921
+cengkeh/01923.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9956
+cengkeh/01927.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9916
+cengkeh/01934.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9924
+cengkeh/01935.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.7602
+cengkeh/01941.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.996
+cengkeh/01948.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9957
+cengkeh/01950.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9843
+cengkeh/01958.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9953
+cengkeh/01970.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9979
+cengkeh/01971.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9874
+cengkeh/01972.jpg,cengkeh,,cengkeh,cengkeh,cengkeh,0.9822
+cengkeh/01977.jpg,cengkeh,,daun salam,daun salam,daun salam,0.8168
+daun jeruk/02008.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9944
+daun jeruk/02009.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9951
+daun jeruk/02013.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9933
+daun jeruk/02027.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9955
+daun jeruk/02033.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9863
+daun jeruk/02038.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9904
+daun jeruk/02056.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9715
+daun jeruk/02061.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9651
+daun jeruk/02074.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.992
+daun jeruk/02078.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9856
+daun jeruk/02084.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9939
+daun jeruk/02095.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9934
+daun jeruk/02100.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9693
+daun jeruk/02108.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9954
+daun jeruk/02118.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.996
+daun jeruk/02126.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9942
+daun jeruk/02131.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9967
+daun jeruk/02135.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9912
+daun jeruk/02142.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9727
+daun jeruk/02155.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9965
+daun jeruk/02156.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9949
+daun jeruk/02186.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9932
+daun jeruk/02189.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9855
+daun jeruk/02191.jpg,daun jeruk,,daun jeruk,daun jeruk,daun jeruk,0.9772
+daun kemangi/02195.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9932
+daun kemangi/02198.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9928
+daun kemangi/02204.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9938
+daun kemangi/02205.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9878
+daun kemangi/02207.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9937
+daun kemangi/02209.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9949
+daun kemangi/02210.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9922
+daun kemangi/02211.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9915
+daun kemangi/02218.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9917
+daun kemangi/02223.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9895
+daun kemangi/02234.jpg,daun kemangi,ragu,daun kemangi,daun kemangi,daun kemangi,0.9888
+daun kemangi/02237.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9919
+daun kemangi/02243.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9909
+daun kemangi/02248.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9948
+daun kemangi/02251.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9868
+daun kemangi/02269.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9907
+daun kemangi/02275.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.978
+daun kemangi/02286.jpg,daun kemangi,ragu,daun kemangi,daun kemangi,daun kemangi,0.9937
+daun kemangi/02302.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.997
+daun kemangi/02320.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9939
+daun kemangi/02371.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9917
+daun kemangi/02393.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9701
+daun kemangi/02397.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9904
+daun kemangi/02401.jpg,daun kemangi,,daun kemangi,daun kemangi,daun kemangi,0.9897
+daun ketumbar/02405.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9951
+daun ketumbar/02413.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9929
+daun ketumbar/02414.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9919
+daun ketumbar/02415.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9947
+daun ketumbar/02438.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9909
+daun ketumbar/02440.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9929
+daun ketumbar/02452.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.985
+daun ketumbar/02453.jpg,daun ketumbar,salah,daun ketumbar,daun ketumbar,daun ketumbar,0.8755
+daun ketumbar/02466.jpg,daun ketumbar,salah,daun ketumbar,daun ketumbar,daun ketumbar,0.9908
+daun ketumbar/02483.jpg,daun ketumbar,,andaliman,andaliman,andaliman,0.8393
+daun ketumbar/02508.jpg,daun ketumbar,salah,daun ketumbar,daun ketumbar,daun ketumbar,0.9663
+daun ketumbar/02510.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9914
+daun ketumbar/02534.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9946
+daun ketumbar/02536.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.8571
+daun ketumbar/02539.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9932
+daun ketumbar/02544.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9908
+daun ketumbar/02549.jpg,daun ketumbar,ragu,daun ketumbar,daun ketumbar,daun ketumbar,0.9424
+daun ketumbar/02554.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9937
+daun ketumbar/02571.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9917
+daun ketumbar/02573.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9934
+daun ketumbar/02587.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9948
+daun ketumbar/02599.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9965
+daun ketumbar/02600.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9912
+daun ketumbar/02610.jpg,daun ketumbar,,daun ketumbar,daun ketumbar,daun ketumbar,0.9944
+daun salam/02616.jpg,daun salam,,daun salam,daun salam,daun salam,0.9953
+daun salam/02627.jpg,daun salam,,daun kemangi,daun kemangi,daun kemangi,0.8388
+daun salam/02635.jpg,daun salam,,daun salam,daun salam,daun salam,0.9952
+daun salam/02657.jpg,daun salam,,daun salam,daun salam,daun salam,0.9312
+daun salam/02699.jpg,daun salam,,daun salam,daun salam,daun salam,0.9714
+daun salam/02700.jpg,daun salam,,daun salam,daun salam,daun salam,0.9943
+daun salam/02704.jpg,daun salam,,daun salam,daun salam,daun salam,0.9713
+daun salam/02705.jpg,daun salam,,daun salam,daun salam,daun salam,0.9968
+daun salam/02707.jpg,daun salam,,daun salam,daun salam,daun salam,0.993
+daun salam/02723.jpg,daun salam,,daun salam,daun salam,daun salam,0.9566
+daun salam/02734.jpg,daun salam,,daun salam,daun salam,daun salam,0.9923
+daun salam/02750.jpg,daun salam,,daun salam,daun salam,daun salam,0.9973
+daun salam/02752.jpg,daun salam,,daun salam,daun salam,daun salam,0.9861
+daun salam/02755.jpg,daun salam,,daun salam,daun salam,daun salam,0.992
+daun salam/02761.jpg,daun salam,,daun salam,daun salam,daun salam,0.9717
+daun salam/02764.jpg,daun salam,,daun jeruk,daun kemangi,daun jeruk,0.3933
+daun salam/02776.jpg,daun salam,,daun salam,daun salam,daun salam,0.9919
+daun salam/02777.jpg,daun salam,,daun salam,daun salam,daun salam,0.9989
+daun salam/02794.jpg,daun salam,,daun salam,daun salam,daun salam,0.9309
+daun salam/02800.jpg,daun salam,,daun salam,daun salam,daun salam,0.9919
+daun salam/02802.jpg,daun salam,,daun salam,daun salam,daun salam,0.997
+daun salam/02805.jpg,daun salam,,daun salam,daun salam,daun salam,0.9951
+daun salam/02808.jpg,daun salam,,daun salam,daun salam,daun salam,0.9832
+daun salam/02816.jpg,daun salam,,daun salam,daun salam,daun salam,0.9986
+jahe/02820.jpg,jahe,,jahe,jahe,jahe,0.9836
+jahe/02828.jpg,jahe,,jahe,jahe,jahe,0.9959
+jahe/02834.jpg,jahe,,jahe,jahe,jahe,0.9824
+jahe/02885.jpg,jahe,,jahe,jahe,jahe,0.9965
+jahe/02891.jpg,jahe,,jahe,jahe,jahe,0.9968
+jahe/02898.jpg,jahe,,jahe,jahe,jahe,0.9681
+jahe/02904.jpg,jahe,,jahe,jahe,jahe,0.9124
+jahe/02909.jpg,jahe,,jahe,jahe,jahe,0.9794
+jahe/02914.jpg,jahe,,jahe,jahe,jahe,0.7635
+jahe/02915.jpg,jahe,,jahe,jahe,jahe,0.9952
+jahe/02927.jpg,jahe,,jahe,jahe,jahe,0.9038
+jahe/02934.jpg,jahe,,jahe,jahe,jahe,0.9978
+jahe/02937.jpg,jahe,,jahe,jahe,jahe,0.9873
+jahe/02938.jpg,jahe,,jahe,jahe,jahe,0.9512
+jahe/02944.jpg,jahe,,jahe,jahe,jahe,0.8016
+jahe/02953.jpg,jahe,,kunyit,jahe,jahe,0.5014
+jahe/02977.jpg,jahe,,jahe,jahe,jahe,0.9022
+jahe/02981.jpg,jahe,,jahe,jahe,jahe,0.9965
+jahe/02986.jpg,jahe,,jahe,jahe,jahe,0.994
+jahe/02989.jpg,jahe,,jahe,jahe,jahe,0.9958
+jahe/02997.jpg,jahe,,jahe,jahe,jahe,0.839
+jahe/03001.jpg,jahe,,jahe,jahe,jahe,0.997
+jahe/03005.jpg,jahe,,jahe,jahe,jahe,0.997
+jahe/03023.jpg,jahe,,jahe,jahe,jahe,0.3167
+jinten/03032.jpg,jinten,,adas,adas,adas,0.7222
+jinten/03036.jpg,jinten,,jinten,jinten,jinten,0.9781
+jinten/03043.jpg,jinten,,jinten,jinten,jinten,0.8284
+jinten/03047.jpg,jinten,,jinten,jinten,jinten,0.988
+jinten/03053.jpg,jinten,,jinten,jinten,jinten,0.9812
+jinten/03056.jpg,jinten,salah,adas,adas,adas,0.9975
+jinten/03058.jpg,jinten,,jinten,jinten,jinten,0.9945
+jinten/03064.jpg,jinten,,jinten,jinten,jinten,0.9941
+jinten/03067.jpg,jinten,,jinten,jinten,jinten,0.9983
+jinten/03068.jpg,jinten,,jinten,jinten,jinten,0.9873
+jinten/03074.jpg,jinten,,jinten,kemukus,jinten,0.4982
+jinten/03091.jpg,jinten,,jinten,jinten,jinten,0.9869
+jinten/03152.jpg,jinten,,jinten,jinten,jinten,0.9625
+jinten/03154.jpg,jinten,,jinten,jinten,jinten,0.9969
+jinten/03159.jpg,jinten,,jinten,jinten,jinten,0.9595
+jinten/03175.jpg,jinten,,jinten,jinten,jinten,0.9298
+jinten/03186.jpg,jinten,,jinten,jinten,jinten,0.9497
+jinten/03188.jpg,jinten,,jinten,jinten,jinten,0.9575
+jinten/03195.jpg,jinten,,jinten,jinten,jinten,0.4093
+jinten/03199.jpg,jinten,,jinten,jinten,jinten,0.9842
+jinten/03210.jpg,jinten,,jinten,jinten,jinten,0.8659
+jinten/03223.jpg,jinten,,adas,jinten,jinten,0.4938
+jinten/03224.jpg,jinten,,jinten,adas,jinten,0.5971
+jinten/03236.jpg,jinten,,jinten,jinten,jinten,0.9762
+kapulaga/03256.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.764
+kapulaga/03261.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9643
+kapulaga/03265.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9911
+kapulaga/03268.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.887
+kapulaga/03270.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9693
+kapulaga/03306.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.8575
+kapulaga/03322.jpg,kapulaga,,pala,kapulaga,kapulaga,0.512
+kapulaga/03340.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.6987
+kapulaga/03342.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9883
+kapulaga/03349.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.7835
+kapulaga/03351.jpg,kapulaga,,kapulaga,lada,kapulaga,0.4924
+kapulaga/03354.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9534
+kapulaga/03358.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9872
+kapulaga/03364.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9851
+kapulaga/03371.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9742
+kapulaga/03382.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.6801
+kapulaga/03388.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9545
+kapulaga/03393.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9896
+kapulaga/03395.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9848
+kapulaga/03412.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9529
+kapulaga/03424.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.8512
+kapulaga/03437.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.981
+kapulaga/03438.jpg,kapulaga,,kapulaga,kapulaga,kapulaga,0.9786
+kapulaga/03439.jpg,kapulaga,salah,biji ketumbar,biji ketumbar,biji ketumbar,0.9945
+kayu manis/03451.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9969
+kayu manis/03457.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9932
+kayu manis/03475.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9831
+kayu manis/03481.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9946
+kayu manis/03492.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9955
+kayu manis/03497.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9966
+kayu manis/03520.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9934
+kayu manis/03539.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9967
+kayu manis/03540.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9962
+kayu manis/03548.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9856
+kayu manis/03551.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9947
+kayu manis/03553.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9789
+kayu manis/03556.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9941
+kayu manis/03564.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9732
+kayu manis/03576.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9943
+kayu manis/03582.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9938
+kayu manis/03591.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9963
+kayu manis/03595.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.98
+kayu manis/03596.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9851
+kayu manis/03599.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9933
+kayu manis/03600.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9961
+kayu manis/03624.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9827
+kayu manis/03639.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9715
+kayu manis/03640.jpg,kayu manis,,kayu manis,kayu manis,kayu manis,0.9946
+kayu secang/03659.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9951
+kayu secang/03660.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9962
+kayu secang/03669.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9966
+kayu secang/03671.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9961
+kayu secang/03676.jpg,kayu secang,,kayu manis,kayu secang,kayu secang,0.553
+kayu secang/03689.jpg,kayu secang,,kayu secang,kapulaga,kayu secang,0.374
+kayu secang/03692.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9964
+kayu secang/03700.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9361
+kayu secang/03735.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9946
+kayu secang/03744.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9929
+kayu secang/03769.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9942
+kayu secang/03772.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.8565
+kayu secang/03776.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9945
+kayu secang/03780.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9143
+kayu secang/03781.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.994
+kayu secang/03788.jpg,kayu secang,,adas,kayu secang,adas,0.3183
+kayu secang/03790.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9779
+kayu secang/03794.jpg,kayu secang,,kayu secang,kunyit,kunyit,0.3941
+kayu secang/03797.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9896
+kayu secang/03802.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9878
+kayu secang/03807.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9957
+kayu secang/03808.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9944
+kayu secang/03810.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9924
+kayu secang/03814.jpg,kayu secang,,kayu secang,kayu secang,kayu secang,0.9903
+kemiri/03865.jpg,kemiri,,kemiri,kemiri,kemiri,0.9893
+kemiri/03867.jpg,kemiri,,kemiri,kemiri,kemiri,0.99
+kemiri/03871.jpg,kemiri,,kemiri,kemiri,kemiri,0.9913
+kemiri/03872.jpg,kemiri,,kemiri,kemiri,kemiri,0.9912
+kemiri/03877.jpg,kemiri,,kemiri,kemiri,kemiri,0.9961
+kemiri/03899.jpg,kemiri,,kemiri,kemiri,kemiri,0.9765
+kemiri/03902.jpg,kemiri,,kemiri,kemiri,kemiri,0.9897
+kemiri/03904.jpg,kemiri,,kemiri,kemiri,kemiri,0.8289
+kemiri/03906.jpg,kemiri,salah,kapulaga,kapulaga,kapulaga,0.9563
+kemiri/03911.jpg,kemiri,,kemiri,kemiri,kemiri,0.9955
+kemiri/03931.jpg,kemiri,,kemiri,kapulaga,kemiri,0.541
+kemiri/03937.jpg,kemiri,,kemiri,kemiri,kemiri,0.9637
+kemiri/03941.jpg,kemiri,,kemiri,kemiri,kemiri,0.9949
+kemiri/03955.jpg,kemiri,,kemiri,kemiri,kemiri,0.9973
+kemiri/03961.jpg,kemiri,,kemiri,kemiri,kemiri,0.894
+kemiri/03977.jpg,kemiri,,kemiri,kemiri,kemiri,0.9954
+kemiri/03984.jpg,kemiri,,kemiri,kemiri,kemiri,0.6455
+kemiri/04005.jpg,kemiri,,kemiri,kemiri,kemiri,0.9866
+kemiri/04007.jpg,kemiri,,kemiri,kemiri,kemiri,0.9723
+kemiri/04010.jpg,kemiri,,kemiri,kemiri,kemiri,0.9384
+kemiri/04016.jpg,kemiri,,kemiri,kemiri,kemiri,0.9958
+kemiri/04030.jpg,kemiri,ragu,lada,kemiri,lada,0.5806
+kemiri/04038.jpg,kemiri,,kemiri,kemiri,kemiri,0.9935
+kemiri/04049.jpg,kemiri,,kemiri,kemiri,kemiri,0.9832
+kemukus/04094.jpg,kemukus,salah,kemukus,kemukus,kemukus,0.9967
+kemukus/04098.jpg,kemukus,ragu,kemukus,kemukus,kemukus,0.9966
+kemukus/04110.jpg,kemukus,salah,kemukus,kemukus,kemukus,0.9939
+kemukus/04122.jpg,kemukus,salah,kemukus,kemukus,kemukus,0.9941
+kemukus/04128.jpg,kemukus,salah,kemukus,kemukus,kemukus,0.9966
+kemukus/04138.jpg,kemukus,salah,kemukus,kemukus,kemukus,0.9848
+kemukus/04146.jpg,kemukus,,kemukus,kemukus,kemukus,0.9381
+kemukus/04157.jpg,kemukus,,kemukus,kemukus,kemukus,0.9969
+kemukus/04159.jpg,kemukus,,kemukus,kemukus,kemukus,0.9969
+kemukus/04161.jpg,kemukus,,kemukus,kemukus,kemukus,0.8042
+kemukus/04173.jpg,kemukus,,kemukus,kemukus,kemukus,0.9824
+kemukus/04175.jpg,kemukus,,kemukus,kemukus,kemukus,0.9608
+kemukus/04177.jpg,kemukus,,kemukus,kemukus,kemukus,0.9974
+kemukus/04178.jpg,kemukus,,kemukus,kemukus,kemukus,0.9746
+kemukus/04186.jpg,kemukus,,kemukus,kemukus,kemukus,0.9957
+kemukus/04188.jpg,kemukus,salah,kemukus,kemukus,kemukus,0.993
+kemukus/04193.jpg,kemukus,salah,kemukus,kemukus,kemukus,0.9969
+kemukus/04210.jpg,kemukus,,kemukus,kemukus,kemukus,0.9842
+kemukus/04217.jpg,kemukus,salah,kemukus,kemukus,kemukus,0.9929
+kemukus/04228.jpg,kemukus,,kemukus,kemukus,kemukus,0.9936
+kemukus/04233.jpg,kemukus,,kemukus,kemukus,kemukus,0.9925
+kemukus/04246.jpg,kemukus,,kemukus,kemukus,kemukus,0.9974
+kemukus/04261.jpg,kemukus,salah,kemukus,kemukus,kemukus,0.9316
+kemukus/04262.jpg,kemukus,,kemukus,kemukus,kemukus,0.9955
+kencur/04296.jpg,kencur,,kencur,kencur,kencur,0.9856
+kencur/04298.jpg,kencur,,kencur,jahe,kencur,0.5606
+kencur/04303.jpg,kencur,ragu,lengkuas,lengkuas,lengkuas,0.9637
+kencur/04308.jpg,kencur,,kencur,kencur,kencur,0.8436
+kencur/04326.jpg,kencur,,kencur,kencur,kencur,0.9969
+kencur/04332.jpg,kencur,ragu,kunyit,kunyit,kunyit,0.5412
+kencur/04344.jpg,kencur,,kencur,kencur,kencur,0.9974
+kencur/04348.jpg,kencur,,kencur,kencur,kencur,0.9286
+kencur/04354.jpg,kencur,,kencur,kencur,kencur,0.8095
+kencur/04360.jpg,kencur,,kencur,kencur,kencur,0.9517
+kencur/04362.jpg,kencur,,kencur,kencur,kencur,0.9809
+kencur/04363.jpg,kencur,,kencur,kencur,kencur,0.9852
+kencur/04376.jpg,kencur,,kluwek,kencur,kencur,0.4797
+kencur/04391.jpg,kencur,,kencur,kencur,kencur,0.9862
+kencur/04411.jpg,kencur,,kencur,kencur,kencur,0.9883
+kencur/04413.jpg,kencur,,kencur,kencur,kencur,0.7635
+kencur/04420.jpg,kencur,,kencur,kencur,kencur,0.6002
+kencur/04424.jpg,kencur,,kencur,kencur,kencur,0.9634
+kencur/04445.jpg,kencur,,kencur,kencur,kencur,0.9956
+kencur/04446.jpg,kencur,,kencur,kencur,kencur,0.9861
+kencur/04447.jpg,kencur,ragu,kencur,kencur,kencur,0.7681
+kencur/04449.jpg,kencur,,wijen,wijen,wijen,0.8636
+kencur/04455.jpg,kencur,,kencur,kencur,kencur,0.9962
+kencur/04465.jpg,kencur,,kencur,kencur,kencur,0.9858
+kluwek/04492.jpg,kluwek,,kluwek,kluwek,kluwek,0.9871
+kluwek/04496.jpg,kluwek,,kluwek,kluwek,kluwek,0.6502
+kluwek/04497.jpg,kluwek,,kluwek,kluwek,kluwek,0.9902
+kluwek/04503.jpg,kluwek,,kluwek,kluwek,kluwek,0.9857
+kluwek/04517.jpg,kluwek,,bukan rempah,kluwek,kluwek,0.338
+kluwek/04525.jpg,kluwek,,kluwek,kluwek,kluwek,0.9949
+kluwek/04554.jpg,kluwek,,kluwek,kluwek,kluwek,0.9939
+kluwek/04564.jpg,kluwek,,kluwek,kluwek,kluwek,0.9954
+kluwek/04570.jpg,kluwek,,kluwek,kluwek,kluwek,0.9933
+kluwek/04571.jpg,kluwek,,kluwek,kluwek,kluwek,0.995
+kluwek/04574.jpg,kluwek,,kluwek,kluwek,kluwek,0.9886
+kluwek/04585.jpg,kluwek,,kluwek,kluwek,kluwek,0.9551
+kluwek/04587.jpg,kluwek,,kluwek,kluwek,kluwek,0.9965
+kluwek/04607.jpg,kluwek,,kluwek,kluwek,kluwek,0.9902
+kluwek/04612.jpg,kluwek,,kluwek,kluwek,kluwek,0.6311
+kluwek/04641.jpg,kluwek,,kluwek,kluwek,kluwek,0.9958
+kluwek/04647.jpg,kluwek,,kluwek,kluwek,kluwek,0.7998
+kluwek/04648.jpg,kluwek,,kluwek,kluwek,kluwek,0.9934
+kluwek/04654.jpg,kluwek,,kluwek,kluwek,kluwek,0.9902
+kluwek/04658.jpg,kluwek,,kluwek,kluwek,kluwek,0.9425
+kluwek/04659.jpg,kluwek,,pala,kluwek,kluwek,0.3653
+kluwek/04682.jpg,kluwek,,kluwek,kluwek,kluwek,0.9912
+kluwek/04684.jpg,kluwek,,kluwek,kluwek,kluwek,0.9962
+kluwek/04688.jpg,kluwek,,kluwek,kluwek,kluwek,0.9689
+kunyit/04695.jpg,kunyit,,kunyit,kunyit,kunyit,0.9171
+kunyit/04704.jpg,kunyit,,kunyit,kunyit,kunyit,0.9966
+kunyit/04707.jpg,kunyit,,kunyit,kunyit,kunyit,0.9958
+kunyit/04708.jpg,kunyit,,kunyit,kunyit,kunyit,0.9849
+kunyit/04720.jpg,kunyit,,kunyit,kunyit,kunyit,0.9957
+kunyit/04723.jpg,kunyit,,kunyit,kunyit,kunyit,0.9848
+kunyit/04724.jpg,kunyit,,kunyit,kunyit,kunyit,0.9965
+kunyit/04737.jpg,kunyit,,kunyit,kunyit,kunyit,0.9901
+kunyit/04742.jpg,kunyit,,kunyit,kunyit,kunyit,0.9936
+kunyit/04745.jpg,kunyit,,kunyit,kunyit,kunyit,0.9865
+kunyit/04746.jpg,kunyit,,kunyit,kunyit,kunyit,0.9961
+kunyit/04750.jpg,kunyit,,kunyit,kunyit,kunyit,0.9925
+kunyit/04754.jpg,kunyit,,kunyit,kunyit,kunyit,0.9892
+kunyit/04775.jpg,kunyit,,kunyit,kunyit,kunyit,0.9973
+kunyit/04784.jpg,kunyit,,kunyit,kunyit,kunyit,0.9906
+kunyit/04792.jpg,kunyit,,kunyit,kunyit,kunyit,0.9944
+kunyit/04793.jpg,kunyit,,kunyit,kunyit,kunyit,0.9958
+kunyit/04800.jpg,kunyit,,kunyit,kunyit,kunyit,0.9906
+kunyit/04810.jpg,kunyit,,kunyit,kunyit,kunyit,0.9956
+kunyit/04831.jpg,kunyit,,kunyit,kunyit,kunyit,0.9952
+kunyit/04834.jpg,kunyit,,kunyit,kunyit,kunyit,0.9868
+kunyit/04859.jpg,kunyit,,kunyit,kunyit,kunyit,0.9605
+kunyit/04879.jpg,kunyit,,kunyit,kunyit,kunyit,0.9977
+kunyit/04889.jpg,kunyit,,kunyit,kunyit,kunyit,0.9675
+lada/04905.jpg,lada,,lada,lada,lada,0.988
+lada/04908.jpg,lada,,lada,lada,lada,0.9941
+lada/04909.jpg,lada,,lada,andaliman,lada,0.7026
+lada/04916.jpg,lada,,lada,lada,lada,0.995
+lada/04923.jpg,lada,,lada,lada,lada,0.9888
+lada/04926.jpg,lada,,lada,lada,lada,0.9868
+lada/04932.jpg,lada,,lada,lada,lada,0.9944
+lada/04939.jpg,lada,,biji ketumbar,lada,lada,0.6149
+lada/04944.jpg,lada,,lada,lada,lada,0.9899
+lada/04977.jpg,lada,,lada,lada,lada,0.9957
+lada/04988.jpg,lada,,lada,lada,lada,0.9742
+lada/04999.jpg,lada,,lada,lada,lada,0.99
+lada/05003.jpg,lada,,lada,lada,lada,0.9905
+lada/05014.jpg,lada,,lada,lada,lada,0.9964
+lada/05018.jpg,lada,,lada,lada,lada,0.9934
+lada/05028.jpg,lada,,lada,lada,lada,0.9815
+lada/05034.jpg,lada,,lada,lada,lada,0.9733
+lada/05042.jpg,lada,,lada,lada,lada,0.976
+lada/05049.jpg,lada,,lada,lada,lada,0.976
+lada/05054.jpg,lada,,lada,lada,lada,0.9877
+lada/05055.jpg,lada,,lada,lada,lada,0.9954
+lada/05068.jpg,lada,,lada,lada,lada,0.7514
+lada/05081.jpg,lada,,lada,lada,lada,0.9968
+lada/05105.jpg,lada,,lada,lada,lada,0.995
+lengkuas/05118.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9014
+lengkuas/05125.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9964
+lengkuas/05127.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9927
+lengkuas/05144.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9902
+lengkuas/05147.jpg,lengkuas,,kencur,lengkuas,lengkuas,0.6905
+lengkuas/05148.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9954
+lengkuas/05151.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.997
+lengkuas/05155.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9981
+lengkuas/05159.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9968
+lengkuas/05162.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9955
+lengkuas/05180.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9635
+lengkuas/05184.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9961
+lengkuas/05185.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9848
+lengkuas/05192.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9955
+lengkuas/05207.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9896
+lengkuas/05211.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.993
+lengkuas/05221.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9946
+lengkuas/05234.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9951
+lengkuas/05249.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9959
+lengkuas/05252.jpg,lengkuas,ragu,lengkuas,lengkuas,lengkuas,0.9788
+lengkuas/05271.jpg,lengkuas,,kunyit,lengkuas,kunyit,0.4508
+lengkuas/05282.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9913
+lengkuas/05300.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9862
+lengkuas/05309.jpg,lengkuas,,lengkuas,lengkuas,lengkuas,0.9022
+pala/05334.jpg,pala,,pala,pala,pala,0.8757
+pala/05345.jpg,pala,,pala,pala,pala,0.9965
+pala/05359.jpg,pala,,pala,pala,pala,0.9926
+pala/05362.jpg,pala,,pala,pala,pala,0.9927
+pala/05373.jpg,pala,,pala,pala,pala,0.9691
+pala/05379.jpg,pala,,pala,pala,pala,0.9844
+pala/05400.jpg,pala,,pala,pala,pala,0.9953
+pala/05405.jpg,pala,,pala,pala,pala,0.9893
+pala/05409.jpg,pala,,pala,pala,pala,0.991
+pala/05411.jpg,pala,,pala,pala,pala,0.9987
+pala/05426.jpg,pala,,pala,pala,pala,0.9944
+pala/05435.jpg,pala,,pala,pala,pala,0.6978
+pala/05436.jpg,pala,salah,pala,pala,pala,0.9803
+pala/05438.jpg,pala,,pala,pala,pala,0.9628
+pala/05453.jpg,pala,,pala,pala,pala,0.9947
+pala/05454.jpg,pala,,pala,pala,pala,0.9919
+pala/05458.jpg,pala,,pala,pala,pala,0.98
+pala/05466.jpg,pala,,pala,pala,pala,0.7561
+pala/05484.jpg,pala,,pala,pala,pala,0.9724
+pala/05486.jpg,pala,,pala,pala,pala,0.9969
+pala/05487.jpg,pala,,pala,pala,pala,0.9765
+pala/05493.jpg,pala,,pala,pala,pala,0.9902
+pala/05495.jpg,pala,,pala,pala,pala,0.9435
+pala/05523.jpg,pala,,pala,pala,pala,0.9912
+saffron/05528.jpg,saffron,,saffron,saffron,saffron,0.9936
+saffron/05536.jpg,saffron,,saffron,saffron,saffron,0.9893
+saffron/05537.jpg,saffron,ragu,saffron,saffron,saffron,0.9921
+saffron/05548.jpg,saffron,,saffron,saffron,saffron,0.9934
+saffron/05554.jpg,saffron,,saffron,saffron,saffron,0.993
+saffron/05563.jpg,saffron,,saffron,saffron,saffron,0.9904
+saffron/05568.jpg,saffron,,saffron,saffron,saffron,0.9933
+saffron/05599.jpg,saffron,,saffron,saffron,saffron,0.9924
+saffron/05607.jpg,saffron,,saffron,saffron,saffron,0.9937
+saffron/05610.jpg,saffron,,saffron,saffron,saffron,0.9858
+saffron/05615.jpg,saffron,,saffron,saffron,saffron,0.9882
+saffron/05618.jpg,saffron,,saffron,saffron,saffron,0.99
+saffron/05637.jpg,saffron,,saffron,saffron,saffron,0.9695
+saffron/05644.jpg,saffron,,saffron,saffron,saffron,0.9968
+saffron/05645.jpg,saffron,,saffron,saffron,saffron,0.9889
+saffron/05662.jpg,saffron,salah,saffron,saffron,saffron,0.9863
+saffron/05676.jpg,saffron,,saffron,saffron,saffron,0.9895
+saffron/05694.jpg,saffron,,saffron,saffron,saffron,0.9771
+saffron/05706.jpg,saffron,,saffron,saffron,saffron,0.9563
+saffron/05712.jpg,saffron,,saffron,saffron,saffron,0.9814
+saffron/05717.jpg,saffron,,saffron,saffron,saffron,0.9915
+saffron/05720.jpg,saffron,,saffron,saffron,saffron,0.9971
+saffron/05721.jpg,saffron,,saffron,saffron,saffron,0.9844
+saffron/05733.jpg,saffron,,saffron,saffron,saffron,0.9925
+serai/05745.jpg,serai,,serai,serai,serai,0.9958
+serai/05747.jpg,serai,,serai,serai,serai,0.9735
+serai/05752.jpg,serai,,serai,serai,serai,0.9927
+serai/05758.jpg,serai,,serai,serai,serai,0.9965
+serai/05761.jpg,serai,,serai,serai,serai,0.9955
+serai/05766.jpg,serai,,serai,serai,serai,0.9965
+serai/05797.jpg,serai,,serai,serai,serai,0.9935
+serai/05802.jpg,serai,,serai,serai,serai,0.9755
+serai/05804.jpg,serai,,serai,serai,serai,0.956
+serai/05809.jpg,serai,,serai,serai,serai,0.9959
+serai/05822.jpg,serai,,serai,serai,serai,0.997
+serai/05826.jpg,serai,,serai,serai,serai,0.9913
+serai/05829.jpg,serai,,serai,serai,serai,0.9909
+serai/05830.jpg,serai,,serai,serai,serai,0.9979
+serai/05835.jpg,serai,,serai,serai,serai,0.9848
+serai/05842.jpg,serai,,serai,serai,serai,0.8757
+serai/05856.jpg,serai,,serai,serai,serai,0.966
+serai/05871.jpg,serai,,serai,serai,serai,0.996
+serai/05887.jpg,serai,,serai,serai,serai,0.9777
+serai/05891.jpg,serai,,serai,serai,serai,0.9924
+serai/05904.jpg,serai,,serai,serai,serai,0.8528
+serai/05907.jpg,serai,,serai,serai,serai,0.9934
+serai/05915.jpg,serai,,serai,serai,serai,0.9856
+serai/05930.jpg,serai,,serai,serai,serai,0.9886
+vanili/05948.jpg,vanili,,vanili,vanili,vanili,0.9978
+vanili/05958.jpg,vanili,,vanili,vanili,vanili,0.6218
+vanili/05964.jpg,vanili,,vanili,vanili,vanili,0.9824
+vanili/05970.jpg,vanili,,vanili,vanili,vanili,0.9719
+vanili/05972.jpg,vanili,,vanili,vanili,vanili,0.9955
+vanili/05979.jpg,vanili,,vanili,vanili,vanili,0.9595
+vanili/06001.jpg,vanili,,vanili,vanili,vanili,0.9021
+vanili/06010.jpg,vanili,,vanili,vanili,vanili,0.9963
+vanili/06021.jpg,vanili,,vanili,vanili,vanili,0.9937
+vanili/06022.jpg,vanili,,vanili,vanili,vanili,0.9938
+vanili/06035.jpg,vanili,,vanili,vanili,vanili,0.9877
+vanili/06045.jpg,vanili,,vanili,vanili,vanili,0.9843
+vanili/06046.jpg,vanili,,vanili,vanili,vanili,0.9803
+vanili/06051.jpg,vanili,,vanili,vanili,vanili,0.9659
+vanili/06054.jpg,vanili,,vanili,vanili,vanili,0.9929
+vanili/06062.jpg,vanili,,vanili,vanili,vanili,0.9941
+vanili/06066.jpg,vanili,,vanili,vanili,vanili,0.9896
+vanili/06080.jpg,vanili,,vanili,vanili,vanili,0.9839
+vanili/06082.jpg,vanili,,vanili,vanili,vanili,0.9689
+vanili/06099.jpg,vanili,,vanili,vanili,vanili,0.9377
+vanili/06121.jpg,vanili,,vanili,vanili,vanili,0.9776
+vanili/06125.jpg,vanili,,vanili,vanili,vanili,0.9728
+vanili/06126.jpg,vanili,,vanili,vanili,vanili,0.9867
+vanili/06143.jpg,vanili,,vanili,vanili,vanili,0.896
+wijen/06154.jpg,wijen,,wijen,wijen,wijen,0.9673
+wijen/06156.jpg,wijen,,wijen,wijen,wijen,0.9907
+wijen/06201.jpg,wijen,,wijen,wijen,wijen,0.9499
+wijen/06205.jpg,wijen,,wijen,wijen,wijen,0.9879
+wijen/06211.jpg,wijen,,wijen,wijen,wijen,0.9923
+wijen/06232.jpg,wijen,,wijen,wijen,wijen,0.9708
+wijen/06233.jpg,wijen,,wijen,wijen,wijen,0.9959
+wijen/06235.jpg,wijen,,wijen,wijen,wijen,0.8508
+wijen/06242.jpg,wijen,,wijen,wijen,wijen,0.972
+wijen/06254.jpg,wijen,,wijen,wijen,wijen,0.9922
+wijen/06265.jpg,wijen,,wijen,wijen,wijen,0.9927
+wijen/06266.jpg,wijen,,wijen,wijen,wijen,0.9929
+wijen/06272.jpg,wijen,,wijen,wijen,wijen,0.9313
+wijen/06291.jpg,wijen,,kayu manis,lada,kayu manis,0.3656
+wijen/06296.jpg,wijen,,wijen,wijen,wijen,0.9805
+wijen/06297.jpg,wijen,,wijen,wijen,wijen,0.9885
+wijen/06299.jpg,wijen,,wijen,wijen,wijen,0.9961
+wijen/06304.jpg,wijen,,wijen,wijen,wijen,0.9898
+wijen/06308.jpg,wijen,,wijen,wijen,wijen,0.9926
+wijen/06315.jpg,wijen,,wijen,wijen,wijen,0.9936
+wijen/06316.jpg,wijen,,wijen,wijen,wijen,0.9949
+wijen/06349.jpg,wijen,,biji ketumbar,biji ketumbar,biji ketumbar,0.8885
+wijen/06357.jpg,wijen,,wijen,wijen,wijen,0.9906
+wijen/06360.jpg,wijen,,wijen,wijen,wijen,0.9954

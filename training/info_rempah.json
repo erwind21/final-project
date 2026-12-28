@@ -1,0 +1,240 @@
+{
+ "info": {
+  "adas": {
+   "latin": "Foeniculum vulgare",
+   "ciri": "Biji ramping berwarna hijau kecokelatan beraroma manis seperti permen karet.",
+   "dipakai": "Roti, kari, dan bumbu masakan berkuah.",
+   "foto": "adas.jpg",
+   "mirip": "jinten"
+  },
+  "andaliman": {
+   "latin": "Zanthoxylum acanthopodium",
+   "ciri": "Butiran kecil bulat berwarna hijau kemerahan yang memberi sensasi kebas di lidah.",
+   "dipakai": "Arsik ikan mas dan bumbu masakan Batak.",
+   "foto": "andaliman.jpg",
+   "mirip": ""
+  },
+  "asam jawa": {
+   "latin": "Tamarindus indica",
+   "ciri": "Polong cokelat berisi daging buah lengket berasa asam.",
+   "dipakai": "Sayur asam, sambal, dan bumbu pepes.",
+   "foto": "asam-jawa.jpg",
+   "mirip": ""
+  },
+  "bawang bombai": {
+   "latin": "Allium cepa",
+   "ciri": "Umbi besar berlapis dengan kulit kuning, cokelat, atau merah.",
+   "dipakai": "Tumisan, sup, steik, dan salad.",
+   "foto": "bawang-bombai.jpg",
+   "mirip": "bawang merah"
+  },
+  "bawang merah": {
+   "latin": "Allium cepa var. aggregatum",
+   "ciri": "Umbi kecil berlapis berwarna merah keunguan, tumbuh berumpun.",
+   "dipakai": "Dasar bumbu hampir semua masakan, termasuk bawang goreng.",
+   "foto": "bawang-merah.jpg",
+   "mirip": "bawang bombai"
+  },
+  "bawang putih": {
+   "latin": "Allium sativum",
+   "ciri": "Umbi bersiung-siung berkulit putih kertas dengan aroma menyengat.",
+   "dipakai": "Bumbu dasar tumisan, goreng, dan sambal.",
+   "foto": "bawang-putih.jpg",
+   "mirip": ""
+  },
+  "biji ketumbar": {
+   "latin": "Coriandrum sativum",
+   "ciri": "Biji kecil bulat berwarna cokelat kekuningan dengan aroma jeruk dan hangat.",
+   "dipakai": "Bumbu halus untuk soto, gulai, dan ayam goreng.",
+   "foto": "biji-ketumbar.jpg",
+   "mirip": "lada"
+  },
+  "bunga lawang": {
+   "latin": "Illicium verum",
+   "ciri": "Buah kering berbentuk bintang berujung delapan, berwarna cokelat tua.",
+   "dipakai": "Kaldu, semur, dan rempah masakan berkuah.",
+   "foto": "bunga-lawang.jpg",
+   "mirip": ""
+  },
+  "cengkeh": {
+   "latin": "Syzygium aromaticum",
+   "ciri": "Kuncup bunga kering kecil berwarna cokelat tua, berbentuk paku, aroma tajam.",
+   "dipakai": "Bumbu kaldu, semur, kue, dan rokok kretek.",
+   "foto": "cengkeh.jpg",
+   "mirip": ""
+  },
+  "daun jeruk": {
+   "latin": "Citrus hystrix",
+   "ciri": "Daun hijau tua mengilap berbentuk dua ruas seperti angka delapan.",
+   "dipakai": "Soto, sambal matah, tom yum, dan pepes.",
+   "foto": "daun-jeruk.jpg",
+   "mirip": ""
+  },
+  "daun kemangi": {
+   "latin": "Ocimum × africanum",
+   "ciri": "Daun hijau kecil dan tipis dengan aroma segar seperti lemon.",
+   "dipakai": "Lalapan, pepes, dan rica-rica.",
+   "foto": "daun-kemangi.jpg",
+   "mirip": ""
+  },
+  "daun ketumbar": {
+   "latin": "Coriandrum sativum",
+   "ciri": "Daun hijau bergerigi halus dengan aroma segar yang khas.",
+   "dipakai": "Taburan segar pada soto, sup, dan salad.",
+   "foto": "daun-ketumbar.jpg",
+   "mirip": "seledri, peterseli"
+  },
+  "daun salam": {
+   "latin": "Syzygium polyanthum",
+   "ciri": "Daun hijau lonjong dengan ujung meruncing dan aroma lembut.",
+   "dipakai": "Semur, gulai, nasi uduk, dan sayur.",
+   "foto": "daun-salam.jpg",
+   "mirip": "daun jeruk"
+  },
+  "jahe": {
+   "latin": "Zingiber officinale",
+   "ciri": "Rimpang bercabang berkulit cokelat muda, daging kuning pucat, rasa pedas hangat.",
+   "dipakai": "Wedang jahe, tumisan, dan penghilang bau amis pada daging atau ikan.",
+   "foto": "jahe.jpg",
+   "mirip": "kencur, lengkuas, kunyit"
+  },
+  "jinten": {
+   "latin": "Cuminum cyminum",
+   "ciri": "Biji ramping cokelat keabu-abuan dengan aroma hangat dan tanah.",
+   "dipakai": "Sate, gulai, kari, dan bumbu kambing.",
+   "foto": "jinten.jpg",
+   "mirip": "adas"
+  },
+  "kapulaga": {
+   "latin": "Amomum compactum, Elettaria cardamomum",
+   "ciri": "Buah kecil bulat berwarna putih krem (kapulaga jawa) atau polong hijau (kapulaga sabrang).",
+   "dipakai": "Gulai, teh rempah, dan kue.",
+   "foto": "kapulaga.jpg",
+   "mirip": ""
+  },
+  "kayu manis": {
+   "latin": "Cinnamomum burmannii",
+   "ciri": "Kulit kayu kering yang menggulung, cokelat kemerahan, aroma manis hangat.",
+   "dipakai": "Kolak, wedang, kue, dan semur.",
+   "foto": "kayu-manis.jpg",
+   "mirip": ""
+  },
+  "kayu secang": {
+   "latin": "Biancaea sappan",
+   "ciri": "Serpihan kayu kering berwarna cokelat kemerahan.",
+   "dipakai": "Direbus menjadi wedang secang berwarna merah.",
+   "foto": "kayu-secang.jpg",
+   "mirip": ""
+  },
+  "kemiri": {
+   "latin": "Aleurites moluccanus",
+   "ciri": "Biji bulat berminyak berwarna krem dengan cangkang keras.",
+   "dipakai": "Penebal bumbu halus untuk opor, sambal, dan gulai. Masak atau sangrai dulu sebelum dihaluskan.",
+   "foto": "kemiri.jpg",
+   "mirip": ""
+  },
+  "kemukus": {
+   "latin": "Piper cubeba",
+   "ciri": "Butiran bulat cokelat kehitaman dengan tangkai kecil seperti ekor.",
+   "dipakai": "Bumbu terbatas dalam masakan tradisional dan ramuan.",
+   "foto": "kemukus.jpg",
+   "mirip": "lada hitam"
+  },
+  "kencur": {
+   "latin": "Kaempferia galanga",
+   "ciri": "Rimpang kecil dan gemuk, kulit cokelat muda, daging putih, aroma tajam khas.",
+   "dipakai": "Bumbu pecel, urap, dan lotek.",
+   "foto": "kencur.jpg",
+   "mirip": "jahe, kunyit, lengkuas"
+  },
+  "kluwek": {
+   "latin": "Pangium edule",
+   "ciri": "Biji besar bercangkang keras cokelat keabu-abuan dengan isi hitam yang lunak.",
+   "dipakai": "Rawon dan brongkos. Pakai kluwek yang sudah difermentasi, karena biji mentahnya beracun.",
+   "foto": "kluwek.jpg",
+   "mirip": "pala"
+  },
+  "kunyit": {
+   "latin": "Curcuma longa",
+   "ciri": "Rimpang berdaging oranye-kuning terang dengan aroma tanah yang hangat.",
+   "dipakai": "Soto, nasi kuning, gulai, kari, dan pewarna alami makanan.",
+   "foto": "kunyit.jpg",
+   "mirip": "jahe, kencur"
+  },
+  "lada": {
+   "latin": "Piper nigrum",
+   "ciri": "Butiran kecil bulat. Di data latih, kelas ini hampir seluruhnya lada putih.",
+   "dipakai": "Penambah rasa pedas hangat pada hampir semua masakan.",
+   "foto": "lada.jpg",
+   "mirip": "biji ketumbar"
+  },
+  "lengkuas": {
+   "latin": "Alpinia galanga",
+   "ciri": "Rimpang keras berserat, kulit krem kemerahan, aroma segar menyerupai pinus.",
+   "dipakai": "Memarkan lalu masukkan ke soto, rendang, gulai, dan opor.",
+   "foto": "lengkuas.jpg",
+   "mirip": "jahe, kencur"
+  },
+  "pala": {
+   "latin": "Myristica fragrans",
+   "ciri": "Biji bulat lonjong berwarna cokelat dengan guratan, aroma hangat dan manis.",
+   "dipakai": "Sup, kue, dan manisan pala dari Maluku.",
+   "foto": "pala.jpg",
+   "mirip": "kluwek"
+  },
+  "saffron": {
+   "latin": "Crocus sativus",
+   "ciri": "Benang sari merah tua yang halus, memberi warna kuning keemasan.",
+   "dipakai": "Nasi briyani, nasi kebuli, dan kue mewah.",
+   "foto": "saffron.jpg",
+   "mirip": "kasumba (safflower)"
+  },
+  "serai": {
+   "latin": "Cymbopogon citratus",
+   "ciri": "Batang putih keunguan berlapis dengan aroma segar seperti lemon.",
+   "dipakai": "Memarkan batangnya untuk soto, gulai, sayur, dan teh serai.",
+   "foto": "serai.jpg",
+   "mirip": ""
+  },
+  "vanili": {
+   "latin": "Vanilla planifolia",
+   "ciri": "Polong panjang ramping berwarna cokelat gelap hingga hitam dengan aroma manis.",
+   "dipakai": "Pengharum kue, puding, dan es krim.",
+   "foto": "vanili.jpg",
+   "mirip": ""
+  },
+  "wijen": {
+   "latin": "Sesamum indicum",
+   "ciri": "Biji sangat kecil, pipih, berwarna putih atau hitam.",
+   "dipakai": "Taburan kue dan roti, serta bahan minyak wijen.",
+   "foto": "wijen.jpg",
+   "mirip": ""
+  }
+ },
+ "contoh": [
+  {
+   "nama": "jahe",
+   "file": "jahe.jpg"
+  },
+  {
+   "nama": "lengkuas",
+   "file": "lengkuas.jpg"
+  },
+  {
+   "nama": "kencur",
+   "file": "kencur.jpg"
+  },
+  {
+   "nama": "kunyit",
+   "file": "kunyit.jpg"
+  },
+  {
+   "nama": "daun jeruk",
+   "file": "daun-jeruk.jpg"
+  },
+  {
+   "nama": "bukan rempah",
+   "file": "bukan-rempah.jpg"
+  }
+ ]
+}
