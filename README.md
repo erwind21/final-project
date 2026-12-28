@@ -404,7 +404,12 @@ Batas 74% dipilih supaya tebakan yang lolos minimal 98% benar di data validasi. 
 Nilainya lebih rendah daripada di data uji. Jumlah fotonya sedikit dan belum mencakup jahe, kunyit, kencur, dan lengkuas, jadi ini hanya gambaran.
 
 ### 5. Tes kamera HP dengan rempah asli
-Satu biji pala yang masih bercangkang hitam ditebak sebagai kluwek. Penyebabnya, sebagian besar foto latih pala sudah dikupas dan berwarna cokelat, sedangkan warna hitam umum di kelas kluwek. Karena itu web menampilkan pembanding untuk rempah yang mirip.
+| Rempah asli | Jawaban web | Dugaan penyebab |
+|---|---|---|
+| Biji pala bercangkang hitam | Kluwek, 76% (salah) | Sebagian besar foto latih pala sudah dikupas dan cokelat, sedangkan warna hitam umum di kelas kluwek |
+| Sepotong kulit kayu manis tebal dan kasar | Belum yakin: jahe 37%, kencur 17%, kayu manis 12% | Sebagian besar foto latih kayu manis berupa batang tergulung yang halus |
+
+Karena temuan ini, web menampilkan pembanding untuk rempah yang mirip, dan menampilkan semua calon saat belum yakin.
 
 ---
 
@@ -501,13 +506,14 @@ final-project/
 
 **Keterbatasan**
 - Pala yang masih bercangkang hitam bisa ditebak kluwek.
+- Kulit kayu manis yang tebal dan kasar sulit dikenali.
 - Kelas kemukus tercampur banyak foto lada hitam, jadi lada hitam bisa ditebak kemukus.
 - Sekitar sepertiga kelas jinten adalah jintan hitam, dan kelas lada hampir seluruhnya lada putih.
 - Data latih asam jawa paling sedikit (59 foto).
 - Tebakan tidak boleh dipakai untuk menentukan apakah tanaman aman dimakan.
 
 **Pengembangan berikutnya**
-- Menambah foto pala bercangkang dan foto kamera HP dari pasar.
+- Menambah foto pala bercangkang, kulit kayu manis tebal, dan foto kamera HP dari pasar.
 - Memperbaiki label kemukus, lada, dan jinten, lalu melatih ulang.
 - Menguji lebih banyak foto dari luar dataset.
 
