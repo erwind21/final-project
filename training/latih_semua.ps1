@@ -8,3 +8,4 @@ foreach ($m in "mobilenetv2", "resnet50") {
 & $Python "$PSScriptRoot\3_ekspor.py"
 & $Python "$PSScriptRoot\4_evaluasi.py"
 & $Python "$PSScriptRoot\5_data_web.py"
+& $Python "$PSScriptRoot\6_analisis_kesalahan.py"
