@@ -143,7 +143,7 @@ Bisa dibuka di HP dan laptop tanpa memasang apa pun. Saat pertama dibuka, browse
 
 ---
 
-## 🏗️ Arsitektur Model
+## 🧠 Arsitektur Model
 
 Kedua model memakai bobot awal ImageNet (transfer learning) dan bagian akhir yang sama.
 
@@ -215,9 +215,9 @@ Nilai di bawah berasal dari 744 foto uji, memakai file model yang benar-benar di
 
 ```
 Akurasi uji
-MobileNetV2  ██████████████████████████████████████  95,0%
-ResNet50     ██████████████████████████████████████  95,8%
-Gabungan     ███████████████████████████████████████  96,5%
+MobileNetV2  ████████████████████████  95,0%
+ResNet50     ████████████████████████  95,8%
+Gabungan     ████████████████████████  96,5%
 ```
 
 ### Kurva training
@@ -408,7 +408,7 @@ Satu biji pala yang masih bercangkang hitam ditebak sebagai kluwek. Penyebabnya,
 
 ---
 
-## ⚖️ Kelebihan dan Kekurangan Model
+## 📐 Kelebihan dan Kekurangan Model
 
 | Model | ✅ Kelebihan | ⚠️ Kekurangan | 💡 Cocok untuk |
 |---|---|---|---|
@@ -484,7 +484,7 @@ final-project/
 
 ---
 
-## 🛠️ Teknologi
+## 🔧 Teknologi
 
 | Bagian | Alat |
 |---|---|
